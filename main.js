@@ -58,22 +58,6 @@ if (num < 1 || num > 10 || isNaN(num)) {
 }
 
 
-let user = Number(prompt("Выберите: 0 - камень, 1 - ножницы, 2 - бумага"));
-
-let computer = Math.floor(Math.random() * 3);
-
-alert("Компьютер выбрал: " + computer);
-
-if (user === computer) {
-    alert("Ничья!");
-} else if (
-    (user === 0 && computer === 1) ||
-    (user === 1 && computer === 2) ||
-    (user === 2 && computer === 0)
-) {
-    alert("Ты победил!");
-} else {
-    alert("Компьютер победил!");
-}
+x
 
 
